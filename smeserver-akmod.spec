@@ -19,8 +19,8 @@ AutoReqProv: no
 wrapper to load akmod service on reboot in order to compil kmod modules
 
 %changelog
-* Day MMMM DD YYYY <brianr@koozali.org> 1.0-1.sme
-- Initial code - create RPM [SME:99999]
+* Thu Feb 13 2025 Jean-Philippe Pialasse <jpp@koozali.org> 1.0-1.sme
+- create akmod wrapper [SME: 12921]
 
 %prep
 
