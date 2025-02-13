@@ -1,3 +1,5 @@
+*.xz
+*.gz
 *.rpm
 *.log
 *spec-20*

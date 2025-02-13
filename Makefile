@@ -1,4 +1,4 @@
-NAME := smeserver-akmod
+NAME := smeserver-akmods
 SPECFILE = $(firstword $(wildcard *.spec))
 
 define find-makefile-common

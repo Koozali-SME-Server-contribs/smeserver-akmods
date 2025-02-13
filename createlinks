@@ -4,7 +4,7 @@ use esmith::Build::CreateLinks qw(:all);
 use esmith::Build::Backup qw(:all);
 
 # our event specific for updating with yum without reboot
-$event = 'smeserver-akmod-update';
+$event = 'smeserver-akmods-update';
 #add here the path to your templates needed to expand
 #see the /etc/systemd/system-preset/49-koozali.preset should be present for systemd integration on all you yum update event
 
@@ -25,17 +25,17 @@ event_link('systemd-reload', $event, '50');
 #event_services($event, 'xxxx' => 'restart', 'yyyy' => 'restart');
 
 #Backup contrib files
-# backup_includes("smeserver-akmod", qw(
+# backup_includes("smeserver-akmods", qw(
     # files(s) to be backed up
 #));
 
 #Other possible entries:
 #Server manager entry
-#panel_link("smeserver-akmod", 'manager');
-#Events to smeserver-akmod
-#$event = 'smeserver-akmod-smeserver-akmod';
-# safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/smeserver-akmod");
-# templates2events("/etc/smeserver-akmod/smeserver-akmod.conf", $event);
+#panel_link("smeserver-akmods", 'manager');
+#Events to smeserver-akmods
+#$event = 'smeserver-akmods-smeserver-akmods';
+# safe_symlink("restart", "root/etc/e-smith/events/$event/services2adjust/smeserver-akmods");
+# templates2events("/etc/smeserver-akmods/smeserver-akmods.conf", $event);
 
 
 

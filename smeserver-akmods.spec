@@ -1,7 +1,7 @@
-%define name smeserver-akmod
+%define name smeserver-akmods
 %define version 1.0
 %define release 1
-Summary: This is what smeserver-akmod does.
+Summary: This is what smeserver-akmods does.
 Name: %{name}
 Version: %{version}
 Release: %{release}%{?dist}
@@ -16,11 +16,11 @@ Requires: smeserver-release >= 11.0
 AutoReqProv: no
 
 %description
-wrapper to load akmod service on reboot in order to compil kmod modules
+wrapper to load akmods service on reboot in order to compil kmod modules
 
 %changelog
 * Thu Feb 13 2025 Jean-Philippe Pialasse <jpp@koozali.org> 1.0-1.sme
-- create akmod wrapper [SME: 12921]
+- create akmods wrapper [SME: 12921]
 
 %prep
 
